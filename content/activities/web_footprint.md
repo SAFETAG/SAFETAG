@@ -38,7 +38,7 @@ walk_through: |
   you can use certain websites to determine the type of CMS a target website is using:
   - https://builtwith.com
   - https://sitecheck.sucuri.net
-  - http://guess.scritch.org
+  - https://eonfoundry.dev/en/tools/website-check (recognizes TYPO3, Shopware, WordPress and Magento)
   For CMS systems, out of date components can mean well-known and easy to exploit by malicious actors.
 
   **Drupal**
